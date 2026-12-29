@@ -1,0 +1,12 @@
+Coin Metrology Project Summary
+========================================
+1.jpeg | Set A (Isolated) | coins=6 | total=1.20 JOD
+2.jpeg | Set A (Low Light) | coins=5 | total=0.95 JOD
+3.jpeg | Set A (Isolated) | coins=4 | total=0.85 JOD
+4.jpeg | Set B (Touching) | coins=3 | total=0.75 JOD
+5.jpeg | Set A (Isolated) | coins=4 | total=0.85 JOD
+6.jpeg | Set C (Cluster) | coins=15 | total=2.55 JOD
+7.jpeg | Set A (Low Light) | coins=2 | total=0.35 JOD
+
+Total detected coins: 39
+Grand total value: 7.50 JOD
